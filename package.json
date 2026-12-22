@@ -63,8 +63,8 @@
     "prepublishOnly": "npm run typecheck && npm run test && npm run test:package"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.2.1",
-    "@deepseek-ai/dsh-web": "0.3.0-rc.3"
+    "@deepseek-ai/cordis": ">=4.2.1 <5.0.0",
+    "@deepseek-ai/dsh-web": ">=0.3.0-rc.3 <1.0.0"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/cordis": {
